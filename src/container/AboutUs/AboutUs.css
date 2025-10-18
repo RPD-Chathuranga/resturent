@@ -1,0 +1,81 @@
+.app__aboutus {
+    position: relative;
+    width: 100%;
+}
+
+.aboutus-overlay{
+    position: absolute;
+    inset: 0;
+}
+
+.aboutus-overlay img {
+    width: 391px;
+    height: 415px;
+    z-index: 0;
+}
+
+.aboutus {
+    z-index: 0; 
+}
+
+.about-us__content{
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    flex-direction: column;
+    text-align: right;
+}
+
+.about-us__knife{
+    margin: 2rem 4rem;
+}
+
+.about-us__knife img{
+    height: 910px;
+}
+
+.app__aboutus-content_history {
+    flex: 1;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-direction: column;
+    text-align: left;
+}
+
+.about-us__content p,
+.app__aboutus-content_history p {
+    margin: 2rem 0;
+    color: var(--color-grey);
+}
+
+@media screen and (min-width: 2000px) {
+    .about-us__knife img{
+        height: 1110px;
+    }
+
+    .about-us__content p,
+    .app__aboutus-content_history p {
+       margin: 4rem 0;
+   
+    }
+
+}
+
+@media screen and (max-width: 900px) {
+    .aboutus{
+        flex-direction: column;
+    }
+
+    .about-us__knife{
+        margin: 4rem 0rem;
+    }
+}
+
+@media screen and (max-width: 650px) {
+    .aboutus-overlay img {
+        width: 80%;
+        height: 320px;
+    }
+}
