@@ -1,0 +1,30 @@
+{
+  "files": {
+    "main.css": "/RPD-Chathuranga/resturent/static/css/main.b5337c72.css",
+    "main.js": "/RPD-Chathuranga/resturent/static/js/main.97cb1d62.js",
+    "static/media/bg.png": "/RPD-Chathuranga/resturent/static/media/bg.3d421b1b5682e1b67deb.png",
+    "static/media/Hero img.png": "/RPD-Chathuranga/resturent/static/media/Hero img.49ec91a86e22bc4fc890.png",
+    "static/media/FIND-us-img.png": "/RPD-Chathuranga/resturent/static/media/FIND-us-img.16d49fe3c6e398abef4e.png",
+    "static/media/Laurels-img.png": "/RPD-Chathuranga/resturent/static/media/Laurels-img.8f3a5643801e540b416e.png",
+    "static/media/chef.png": "/RPD-Chathuranga/resturent/static/media/chef.a0647e8d3d3e136f287a.png",
+    "static/media/gallery-1.png": "/RPD-Chathuranga/resturent/static/media/gallery-1.c36a695f8a3b9d311106.png",
+    "static/media/gallery-2.png": "/RPD-Chathuranga/resturent/static/media/gallery-2.ea4531c4aafebb4f4a54.png",
+    "static/media/gallery-3.png": "/RPD-Chathuranga/resturent/static/media/gallery-3.cbdca6edd3283ac4ee29.png",
+    "static/media/gallery-4.png": "/RPD-Chathuranga/resturent/static/media/gallery-4.5c51b7cf3522976bded7.png",
+    "static/media/cocktail.png": "/RPD-Chathuranga/resturent/static/media/cocktail.cb9fe3355b49489fa0a2.png",
+    "static/media/Knife.png": "/RPD-Chathuranga/resturent/static/media/Knife.008082a4d2cf77f217bf.png",
+    "static/media/G.png": "/RPD-Chathuranga/resturent/static/media/G.b571eb82e589ec305ec9.png",
+    "static/media/Award-2.png": "/RPD-Chathuranga/resturent/static/media/Award-2.8bbdd51499739653b003.png",
+    "static/media/Award-5.png": "/RPD-Chathuranga/resturent/static/media/Award-5.48a7f5206184009dcb29.png",
+    "static/media/Award-1.png": "/RPD-Chathuranga/resturent/static/media/Award-1.361a4bc44b59b55abeda.png",
+    "static/media/Award-3.png": "/RPD-Chathuranga/resturent/static/media/Award-3.3f7ee934c17dccbd5fc6.png",
+    "static/media/signature.png": "/RPD-Chathuranga/resturent/static/media/signature.9bf0bd90ad4caa17991f.png",
+    "index.html": "/RPD-Chathuranga/resturent/index.html",
+    "main.b5337c72.css.map": "/RPD-Chathuranga/resturent/static/css/main.b5337c72.css.map",
+    "main.97cb1d62.js.map": "/RPD-Chathuranga/resturent/static/js/main.97cb1d62.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b5337c72.css",
+    "static/js/main.97cb1d62.js"
+  ]
+}
